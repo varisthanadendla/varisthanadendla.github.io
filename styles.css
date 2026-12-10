@@ -215,7 +215,7 @@ h1 span { color: #ff648f; }
 
 .game-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   padding-bottom: 48px;
 }
@@ -240,6 +240,7 @@ h1 span { color: #ff648f; }
 
 .tetris-card { background: var(--yellow); }
 .tic-card { background: #ffb2c9; }
+.world-card { background: #7ee0c4; }
 
 .card-heading {
   display: flex;
@@ -308,6 +309,27 @@ h1 span { color: #ff648f; }
   bottom: 12px;
   border: 4px solid var(--pink);
   border-radius: 50%;
+}
+
+.world-icon {
+  display: grid;
+  place-items: center;
+  border: 4px solid var(--ink);
+  background: #58bfe9;
+  box-shadow: 5px 5px 0 rgba(38,50,74,.16);
+}
+
+.world-icon i {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--ink);
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 32% 38%, var(--mint) 0 18%, transparent 19%),
+    radial-gradient(ellipse at 67% 68%, var(--yellow) 0 16%, transparent 17%),
+    radial-gradient(ellipse at 54% 22%, var(--mint) 0 10%, transparent 11%),
+    #fff;
+  box-shadow: inset -7px -4px 0 rgba(38,50,74,.12);
 }
 
 .card-copy { margin-top: 26px; }
