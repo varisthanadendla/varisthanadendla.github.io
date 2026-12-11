@@ -267,6 +267,7 @@ h1 span { color: #ff648f; }
 .tag-card { background: #ff9a76; }
 .world-card { background: #7ee0c4; }
 .element-card { background: #b9b3ff; }
+.money-card { background: #ffe89a; }
 
 .card-heading {
   display: flex;
@@ -399,6 +400,28 @@ h1 span { color: #ff648f; }
   top: 6px;
   font-size: 12px;
   font-style: normal;
+}
+
+.money-icon {
+  display: grid;
+  place-items: center;
+  border: 4px solid var(--ink);
+  border-radius: 50%;
+  background: #fff7b8;
+  box-shadow: 5px 5px 0 rgba(38,50,74,.16);
+  color: #38a169;
+  font-family: "Fredoka", sans-serif;
+}
+
+.money-icon b {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border: 3px dashed #38a169;
+  border-radius: 50%;
+  font-size: 38px;
+  line-height: 1;
 }
 
 .card-copy { margin-top: 26px; }
