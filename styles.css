@@ -268,6 +268,7 @@ h1 span { color: #ff648f; }
 .world-card { background: #7ee0c4; }
 .element-card { background: #b9b3ff; }
 .money-card { background: #ffe89a; }
+.regame-card { background: #82d7f0; }
 
 .card-heading {
   display: flex;
@@ -422,6 +423,21 @@ h1 span { color: #ff648f; }
   border-radius: 50%;
   font-size: 38px;
   line-height: 1;
+}
+
+.regame-icon {
+  display: grid;
+  place-items: center;
+  border: 4px solid var(--ink);
+  background: #ffd85a;
+  box-shadow: 5px 5px 0 rgba(38,50,74,.16);
+  transform: rotate(-3deg);
+}
+
+.regame-icon svg {
+  width: 82px;
+  height: 82px;
+  display: block;
 }
 
 .card-copy { margin-top: 26px; }
