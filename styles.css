@@ -213,59 +213,6 @@ h1 span { color: #ff648f; }
   color: var(--pink);
 }
 
-.logo-mascot {
-  position: absolute;
-  left: -18px;
-  top: 126px;
-  width: 80px;
-  height: 88px;
-  z-index: 3;
-  animation: float 3s ease-in-out infinite reverse;
-}
-
-.logo-mascot-face {
-  position: absolute;
-  left: 10px;
-  top: 0;
-  width: 58px;
-  height: 58px;
-  display: grid;
-  place-items: center;
-  border: 3px solid var(--ink);
-  border-radius: 22px;
-  background: var(--yellow);
-  box-shadow: 4px 4px 0 var(--ink);
-  font-size: 17px;
-  transform: rotate(-4deg);
-}
-
-.logo-arm,
-.logo-foot {
-  position: absolute;
-  display: block;
-  border: 3px solid var(--ink);
-  border-radius: 8px;
-  background: var(--pink);
-}
-
-.logo-arm {
-  top: 28px;
-  width: 18px;
-  height: 7px;
-}
-
-.left-arm { left: 0; transform: rotate(-35deg); }
-.right-arm { right: 0; transform: rotate(35deg); }
-
-.logo-foot {
-  bottom: 3px;
-  width: 8px;
-  height: 17px;
-}
-
-.left-foot { left: 26px; transform: rotate(12deg); }
-.right-foot { right: 26px; transform: rotate(-12deg); }
-
 .game-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
